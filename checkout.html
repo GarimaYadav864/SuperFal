@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SuperPhal - Checkout</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1 style="text-align:center; margin-top:100px;">Checkout</h1>
+
+<div class="checkout-container">
+
+    <div class="order-summary">
+        <h2>Order Summary</h2>
+        <div class="summary-items"></div>
+        <h3 class="summary-total"></h3>
+    </div>
+
+    <div class="billing-form">
+        <h2>Billing Details</h2>
+        <input type="text" placeholder="Full Name" required>
+        <input type="text" placeholder="Address" required>
+        <input type="text" placeholder="City" required>
+        <input type="text" placeholder="Phone Number" required>
+        <button onclick="placeOrder()">Place Order</button>
+    </div>
+
+</div>
+
+<script src="js/checkout.js"></script>
+</body>
+</html>
